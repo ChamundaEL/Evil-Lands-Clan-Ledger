@@ -34,7 +34,7 @@ Offline Android app for tracking and managing clan ledger entries.
 * **Hunts, Alarms & Shield Library**
   * Plan raid parties on a calendar, run standalone local reminders (such as a manual World Boss alarm), and customize crests from the built-in shield icon library.
 * **100% Offline SQLite/WAL Storage & Backups**
-  * Local SQLite/WAL database with audit logs and zero-cloud exports (**CSV**, **JSON** full backup/restore, and **`.db`** snapshots)[cite: 13, 14, 15, 16, 17, 18].
+  * Local SQLite/WAL database with audit logs and zero-cloud exports (**CSV**, **JSON** full backup/restore, and **`.db`** snapshots).
 
 ---
 
