@@ -39,7 +39,7 @@ Offline Android app for tracking and managing clan ledger entries.
 ## Privacy & Game-Safety Architecture
 
 * **Zero internet permission:** No accounts, no servers, no ads, and no telemetry/analytics.
-* **No game interference:** Does **not** read game memory, modify game files, inject code, intercept network traffic, read live game timers, or automate gameplay.
+* **No game interference:** Does **not** read game memory, modify game files, inject code, intercept network traffic, read live game timers, nor automate gameplay.
 
 ---
 
