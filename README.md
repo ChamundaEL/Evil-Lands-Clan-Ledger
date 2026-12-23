@@ -15,8 +15,6 @@ Offline Android app for tracking and managing clan ledger entries.
 | :---: | :---: | :---: |
 | ![Settings](./Settings.jpg) | ![Backup Files](./Backup%20Files.jpg) | ![Clan Icons](./Clan%20Icons.jpg) |
 
-> Put these images in the same folder as `README.md` (or update the paths if they live in a `screenshots/` folder).
-
 ---
 
 ## Key Features
