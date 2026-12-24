@@ -2,7 +2,7 @@
 
 **EL Clan Ledger** is a **100% offline** Android roster, raid, and weekly bounty manager built for RPG clan leaders. It stores everything locally on your device in SQLite, has **zero internet permissions**, and requires **no account, no login, and no cloud sync**.
 
-> **Built by [चामुण्डा](https://github.com/ChamundaEL/Evil-Lands-Clan-Ledger/commits?author=ChamundaEL)** · Version `1.3` · Android `7.0+` (`minSdk 24`)
+> **Built by [चामुण्डा](https://github.com/ChamundaEL/Evil-Lands-Clan-Ledger/commits?author=ChamundaEL)** · Version `1.4` · Android `7.0+` (`minSdk 24`)
 
 ---
 
@@ -145,7 +145,7 @@ EL Clan Ledger is designed to be completely isolated from games and the internet
 
 ## Installation
 
-1. Open the [Releases](https://github.com/ChamundaEL/Evil-Lands-Clan-Ledger/releases) page and download the latest APK (e.g., `v1.3`).
+1. Open the [Releases](https://github.com/ChamundaEL/Evil-Lands-Clan-Ledger/releases) page and download the latest APK (e.g., `v1.4`).
 2. Install the APK on your Android device.
 3. Only grant **Display over other apps** if you want to use the floating overlay widget.
 
